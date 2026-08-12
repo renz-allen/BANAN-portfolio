@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renz Allen A. Banan - Digital Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="container">
+            <img src="profile.png" alt="Renz Allen A. Banan" class="profile-pic">
+
+            <h1>Renz Allen A. Banan</h1>
+            <p class="subtitle">Bachelor of Science in Information Technology</p>
+            <p class="school-name">FAITH Colleges</p>
+
+            <div class="contact-info">
+                <span>✉ allenrenz1124@gmail.com</span>
+            </div>
+
+            <div class="js-features">
+                <h3 id="welcomeMessage"></h3>
+
+                <p>
+                    <strong>Current Date:</strong>
+                    <span id="currentDate"></span>
+                </p>
+
+                <p>
+                    <strong>Digital Clock:</strong>
+                    <span id="digitalClock"></span>
+                </p>
+
+                <button id="themeButton" class="js-button">Dark Mode</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-layout">
+        <main>
+
+            <section id="about" class="card about-section">
+                <h2>About Me</h2>
+
+                <p>
+                    I am a passionate BSIT student with a deep interest in web development,
+                    server administration, and cybersecurity. My goal is to leverage my
+                    problem-solving skills and technical background to build efficient digital
+                    solutions during my upcoming journey. Through various academic projects and
+                    self-learning, I have developed a solid foundation in basic web architecture
+                    and teamwork, and I am eager to expand my knowledge in modern web frameworks.
+                </p>
+            </section>
+
+            <section class="card javascript-tools">
+                <h2>JavaScript Features</h2>
+
+                <button id="aboutButton" class="js-button">
+                    Hide About Me
+                </button>
+
+                <button id="counterButton" class="js-button">
+                    Button Clicked: 0 Times
+                </button>
+
+                <p id="quote"></p>
+            </section>
+
+            <section id="education" class="card">
+                <h2>Educational Background</h2>
+
+                <table class="edu-table">
+                    <thead>
+                        <tr>
+                            <th>Level</th>
+                            <th>School</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Elementary</td>
+                            <td>Golden Pond School</td>
+                            <td>2012 - 2018</td>
+                        </tr>
+
+                        <tr>
+                            <td>High School</td>
+                            <td>San Guillermo Academy / Fidelis SHS</td>
+                            <td>2018 - 2024</td>
+                        </tr>
+
+                        <tr>
+                            <td>College</td>
+                            <td>FAITH Colleges</td>
+                            <td>Present</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="gallery" class="card">
+                <h2>My Projects & Activities</h2>
+
+                <div class="portfolio-gallery">
+
+                    <div class="gallery-item">
+                        <img src="cits.jpg" alt="Community Issue Tracker System">
+                        <div class="gallery-caption">
+                            Community Issue Tracker System
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="valentines.png" alt="Valentine's Day Website">
+                        <div class="gallery-caption">
+                            Valentine's Day Website
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="volume.png" alt="Cursed Volume">
+                        <div class="gallery-caption">
+                            Cursed Volume
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/400/300?random=4" alt="Employee Management System">
+                        <div class="gallery-caption">
+                            Employee Management System
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="skills" class="card">
+                <h2>Skills</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Organized</h3>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Communication</h3>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Teamwork</h3>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Multitasking</h3>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Adaptability</h3>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Time Management</h3>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Favorite Websites</h2>
+
+                <ul class="website-links">
+                    <li>
+                        <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+                            Google
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+                            YouTube
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://github.com/renz-allen" target="_blank" rel="noopener noreferrer">
+                            GitHub
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="contact" class="card">
+                <h2>Contact Me</h2>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Your Full Name"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Your Email Address"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Your Message..."
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        Submit
+                    </button>
+
+                </form>
+            </section>
+
+        </main>
+
+        <aside>
+            <section class="card">
+                <h2>Languages to Learn</h2>
+
+                <ol class="languages-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                </ol>
+            </section>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Renz Allen A. Banan</p>
+        <p>BS Information Technology</p>
+        <p>allenrenz@gmail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
